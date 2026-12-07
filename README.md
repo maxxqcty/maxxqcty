@@ -32,9 +32,9 @@
 <!-- haiku:start -->
 <div align="center">
 
-*Yet we pull no thread*<br>*the dance goes on without us*<br>*and we dance again*
+*And so the day ends*<br>*the candle gutters to ash*<br>*and the morn comes on*
 
-<sub>2026-12-06</sub>
+<sub>2026-12-07</sub>
 
 </div>
 <!-- haiku:end -->
