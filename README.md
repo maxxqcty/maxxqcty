@@ -32,9 +32,9 @@
 <!-- haiku:start -->
 <div align="center">
 
-*Doth dust remember*<br>*the dust that was a crowned king*<br>*no tongue shall reply*
+*We are but players*<br>*who act our parts in shadow*<br>*then fall the curtain*
 
-<sub>2026-12-09</sub>
+<sub>2026-12-10</sub>
 
 </div>
 <!-- haiku:end -->
