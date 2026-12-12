@@ -32,9 +32,9 @@
 <!-- haiku:start -->
 <div align="center">
 
-*The good year grows old*<br>*and swallows build against eaves*<br>*while summer still holds*
+*O look in the glass*<br>*the face that looks is not thine*<br>*but a mask of time*
 
-<sub>2026-12-11</sub>
+<sub>2026-12-12</sub>
 
 </div>
 <!-- haiku:end -->
