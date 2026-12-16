@@ -32,9 +32,9 @@
 <!-- haiku:start -->
 <div align="center">
 
-*Anon the long sleep*<br>*no drum shall wake the still house*<br>*not one may follow*
+*The dead do not walk*<br>*yet still I hear them at night*<br>*calling out my name*
 
-<sub>2026-12-14</sub>
+<sub>2026-12-16</sub>
 
 </div>
 <!-- haiku:end -->
