@@ -32,9 +32,9 @@
 <!-- haiku:start -->
 <div align="center">
 
-*The dead do not walk*<br>*yet still I hear them at night*<br>*calling out my name*
+*Beauty is a rose*<br>*that knows the frost ere it falls*<br>*and bows its fair head*
 
-<sub>2026-12-16</sub>
+<sub>2026-12-17</sub>
 
 </div>
 <!-- haiku:end -->
