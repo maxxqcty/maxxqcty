@@ -32,9 +32,9 @@
 <!-- haiku:start -->
 <div align="center">
 
-*And dust shall be king*<br>*when gold and marble are gone*<br>*and the throne is clay*
+*How lone the night is*<br>*where owls repeat to the stones*<br>*the names of dead kings*
 
-<sub>2026-12-18</sub>
+<sub>2026-12-19</sub>
 
 </div>
 <!-- haiku:end -->
