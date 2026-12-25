@@ -32,9 +32,9 @@
 <!-- haiku:start -->
 <div align="center">
 
-*I know not my heart*<br>*it beats beneath a false breast*<br>*like some dark traitor*
+*And we are small ships*<br>*on seas that no man has mapped*<br>*and then the night comes*
 
-<sub>2026-12-24</sub>
+<sub>2026-12-25</sub>
 
 </div>
 <!-- haiku:end -->
