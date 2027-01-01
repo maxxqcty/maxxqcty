@@ -32,9 +32,9 @@
 <!-- haiku:start -->
 <div align="center">
 
-*Now the clock strikes one*<br>*and the long hall holds its breath*<br>*and then sleeps again*
+*O fair Rose, thou art*<br>*too brief a flower for me*<br>*and summer must die*
 
-<sub>2026-12-31</sub>
+<sub>2027-01-01</sub>
 
 </div>
 <!-- haiku:end -->
