@@ -32,9 +32,9 @@
 <!-- haiku:start -->
 <div align="center">
 
-*O fair Rose, thou art*<br>*too brief a flower for me*<br>*and summer must die*
+*Doth dust remember*<br>*the dust that was a crowned king*<br>*no tongue shall reply*
 
-<sub>2027-01-01</sub>
+<sub>2027-01-02</sub>
 
 </div>
 <!-- haiku:end -->
